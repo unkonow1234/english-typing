@@ -1,0 +1,54 @@
+/* style.css */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #282c34;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#home-screen, #game-screen, #game-over-screen, #game-clear-screen {
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    background: #1e2027;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+button {
+    background-color: #61dafb;
+    border: none;
+    padding: 15px 30px;
+    margin-top: 15px;
+    color: black;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #21a1f1;
+}
+
+input {
+    width: 80%;
+    padding: 15px;
+    font-size: 1.2rem;
+    margin: 20px auto;
+    display: block;
+    border: 2px solid #61dafb;
+    border-radius: 8px;
+    background: #1e2027;
+    color: white;
+    text-align: center;
+}
+/* 鬼畜モード時に背景を変更 */
+body.hard-mode {
+    background-color: #2b0000; /* ダークレッド */
+}
